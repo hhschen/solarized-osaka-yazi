@@ -53,13 +53,13 @@ inactive = { fg = "#adb7b7", bg = "#fdf5e2" }
 
 [mode]
 normal_main = { fg = "#ffffff", bg = "#268bd3", bold = true }
-normal_alt  = { fg = "#268bd3", bg = "#adb7b7" }
+normal_alt  = { fg = "#268bd3", bg = "#ede7d3" }
 
 select_main = { fg = "#ffffff", bg = "#d23681", bold = true }
-select_alt  = { fg = "#d23681", bg = "#adb7b7" }
+select_alt  = { fg = "#d23681", bg = "#ede7d3" }
 
 unset_main = { fg = "#ffffff", bg = "#6d71c4", bold = true }
-unset_alt  = { fg = "#6d71c4", bg = "#adb7b7" }
+unset_alt  = { fg = "#6d71c4", bg = "#ede7d3" }
 
 # : }}}
 
