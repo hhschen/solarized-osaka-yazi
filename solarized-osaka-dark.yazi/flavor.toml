@@ -111,10 +111,10 @@ separator_style = { fg = "#576d74" }
 
 [confirm]
 border     = { fg = "#46acf5" }
-title      = { fg = "#063540" }
+title      = { fg = "#46acf5", bold = true }
 body       = {}
 list       = {}
-btn_yes    = { bg = "#1a6397" }
+btn_yes    = { fg = "#eee8d5", bg = "#1a6397", bold = true }
 btn_no     = {}
 btn_labels = [ "  [Y]es  ", "  (N)o  " ]
 
